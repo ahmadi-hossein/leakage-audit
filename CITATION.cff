@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "leakage-audit: duplicate-leakage and acquisition-bias audit for image datasets"
+abstract: "A two-stage audit for image classification datasets. It finds exact and near-duplicate images that leak across train/test splits, builds a leakage-free cluster-aware split, and probes whether the dataset itself gives away the class through acquisition artefacts."
+type: software
+authors:
+  - family-names: "Ahmadi"
+    given-names: "Hossein"
+repository-code: "https://github.com/ahmadi-hossein/leakage-audit"
+license: MIT
+keywords:
+  - data leakage
+  - duplicate detection
+  - perceptual hash
+  - train test split
+  - acquisition bias
+  - medical imaging
+  - machine learning evaluation
